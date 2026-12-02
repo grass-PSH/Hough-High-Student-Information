@@ -1,4 +1,4 @@
-/* Sitewright site script: menu, sticky header, animations, sliders, lightbox,
+/* Ashlit Builder site script: menu, sticky header, animations, sliders, lightbox,
    counters and the contact form. No dependencies; safe to load on every page. */
 (function () {
   'use strict';
